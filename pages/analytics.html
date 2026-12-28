@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>التحليلات | واصل</title>
+<link rel="stylesheet" href="/src/css/base.css"><link rel="stylesheet" href="/src/css/dashboard.css">
+</head><body class="app-body">
+<header class="topbar">
+  <a class="brand" href="/pages/dashboard.html"><span class="brand-mark">و</span><span class="brand-name">WASEL<span>.</span></span></a>
+  <span class="topbar-note" data-user-role>بوابة الإدارة</span>
+  <button class="button button-soft" id="logoutBtn" type="button">تسجيل الخروج</button>
+</header>
+<div class="app-shell"><aside class="sidebar">
+  <div class="sidebar-title">القائمة الرئيسية</div>
+  <a class="side-link" href="/pages/dashboard.html">▦ نظرة عامة</a>
+  <a class="side-link" href="/pages/reports.html">▤ إدارة البلاغات</a>
+  <a class="side-link" href="/pages/inspectors.html">⌖ التفتيش الميداني</a>
+  <a class="side-link" href="/pages/analytics.html">◫ التحليلات والمؤشرات</a>
+  <div class="sidebar-title">الحساب</div>
+  <div class="side-link" style="cursor:default"><span data-user-name>المستخدم</span></div>
+</aside>
+<main class="main-content">
+  <div class="page-heading"><div><span class="eyebrow">دعم اتخاذ القرار</span><h1>التحليلات والمؤشرات</h1><p class="muted small">ملخص أولي للبيانات المتاحة لحسابك.</p></div></div>
+  <section class="card content-card">
+    <h2>مؤشرات البلاغات</h2>
+    <p id="analyticsSummary" class="notice info">جارٍ تحميل المؤشرات...</p>
+    <p class="muted small">ستضاف الرسوم البيانية والمقارنات الجغرافية بعد اعتماد قواعد الوصول وجودة البيانات.</p>
+  </section>
+</main></div>
+<script type="module" src="/src/js/analytics.js"></script>
+</body></html>

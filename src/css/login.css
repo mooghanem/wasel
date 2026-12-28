@@ -1,0 +1,41 @@
+main.login-main { min-height: calc(100vh - 130px); display: grid; place-items: center; padding: 38px 18px; }
+.login-layout {
+  width: min(100%, 1020px); display: grid; grid-template-columns: .95fr 1.05fr;
+  overflow: hidden; border-radius: 32px; background: white; box-shadow: 0 25px 70px #1f24331a;
+}
+.login-visual {
+  padding: 48px 38px; color: white; display: flex; flex-direction: column;
+  justify-content: space-between; min-height: 570px; position: relative; overflow: hidden;
+  background: linear-gradient(145deg, #0c4a6e, #0ea5e9);
+}
+.login-visual:before, .login-visual:after {
+  content: ''; position: absolute; border-radius: 50%; background: #ffffff12;
+}
+.login-visual:before { width: 300px; height: 300px; top: -130px; left: -110px; }
+.login-visual:after { width: 240px; height: 240px; bottom: -130px; right: -90px; background: #fb718533; }
+.visual-content, .visual-footer { position: relative; z-index: 1; }
+.visual-kicker { color: #bae6fd; font-size: 13px; font-weight: 800; }
+.visual-symbol { display: grid; place-items: center; height: 190px; font-size: 100px; }
+.login-visual h2 { font-size: 29px; line-height: 1.6; margin: 0 0 10px; }
+.login-visual p { color: #ffffffc9; line-height: 2; font-size: 14px; }
+.visual-footer { color: #ffffffa8; font-size: 11px; }
+.login-form-panel { padding: 52px 48px; display: flex; flex-direction: column; justify-content: center; }
+.login-form-panel h1 { margin: 18px 0 5px; font-size: 29px; }
+.login-subtitle { color: var(--muted); font-size: 13px; line-height: 2; margin: 0 0 25px; }
+.password-wrap { position: relative; }
+.password-wrap input { padding-left: 65px; }
+.password-toggle {
+  position: absolute; left: 10px; top: 50%; transform: translateY(-50%);
+  border: 0; background: none; color: var(--sky); cursor: pointer; font-size: 12px; font-weight: 700;
+}
+.login-submit { width: 100%; margin-top: 8px; padding: 14px; }
+.login-submit:disabled { opacity: .6; cursor: wait; transform: none; }
+.login-security { display: flex; gap: 10px; margin-top: 23px; padding: 13px; background: #eff8ff; border-radius: 13px; color: var(--deep); font-size: 11px; line-height: 1.8; }
+@media (max-width: 760px) {
+  .login-layout { max-width: 480px; grid-template-columns: 1fr; }
+  .login-visual { min-height: auto; padding: 27px; }
+  .visual-symbol { height: 75px; font-size: 55px; }
+  .login-visual h2 { font-size: 22px; }
+  .visual-footer { display: none; }
+  .login-form-panel { padding: 32px 25px; }
+}

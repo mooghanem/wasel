@@ -1,0 +1,36 @@
+body.app-body { background: #f5f8fb; }
+.app-shell { display: grid; grid-template-columns: 245px minmax(0,1fr); min-height: calc(100vh - 74px); }
+.sidebar { background: #0c4a6e; color: white; padding: 25px 16px; }
+.sidebar-title { font-size: 11px; color: #bae6fd; padding: 10px 12px; font-weight: 800; }
+.side-link {
+  display: flex; align-items: center; gap: 10px; color: #e2f4ff; text-decoration: none;
+  padding: 12px; border-radius: 12px; margin: 4px 0; font-size: 13px;
+}
+.side-link:hover, .side-link.active { background: #ffffff1b; color: white; }
+.main-content { padding: 30px clamp(16px, 3vw, 38px); min-width: 0; }
+.page-heading { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin-bottom: 25px; }
+.page-heading h1 { margin: 0; font-size: 27px; }
+.stats-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 15px; margin-bottom: 22px; }
+.stat-card { padding: 20px; }
+.stat-label { color: var(--muted); font-size: 12px; }
+.stat-value { font: 800 30px 'Poppins',sans-serif; color: var(--deep); margin-top: 8px; }
+.content-card { padding: 22px; margin-bottom: 20px; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 650px; text-align: right; font-size: 13px; }
+th, td { padding: 14px 12px; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-size: 12px; background: #f8fafc; }
+.status { display: inline-block; border-radius: 99px; padding: 4px 10px; font-size: 11px; background: #eff6ff; color: #1d4ed8; }
+.status.urgent { background: #fff1f2; color: #be123c; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.toolbar input, .toolbar select { border: 1px solid #dce5ec; background: white; padding: 10px 12px; border-radius: 10px; }
+@media (max-width: 900px) {
+  .stats-grid { grid-template-columns: repeat(2,1fr); }
+}
+@media (max-width: 650px) {
+  .app-shell { grid-template-columns: 1fr; }
+  .sidebar { display: flex; overflow-x: auto; padding: 8px; gap: 4px; }
+  .sidebar-title { display: none; }
+  .side-link { white-space: nowrap; margin: 0; }
+  .main-content { padding: 22px 13px; }
+  .page-heading { align-items: flex-start; flex-direction: column; }
+}

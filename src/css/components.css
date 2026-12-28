@@ -1,0 +1,4 @@
+/* Shared UI refinements and reusable components. */
+.empty-state { padding: 35px 15px; text-align: center; color: var(--muted); }
+.empty-state strong { display: block; color: var(--deep); margin-bottom: 6px; }
+.data-note { border-right: 3px solid var(--sky); padding: 10px 13px; background: #f0f9ff; color: var(--deep); font-size: 12px; line-height: 1.8; }

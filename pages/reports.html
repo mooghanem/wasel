@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إدارة البلاغات | واصل</title>
+<link rel="stylesheet" href="/src/css/base.css"><link rel="stylesheet" href="/src/css/dashboard.css">
+</head><body class="app-body">
+<header class="topbar">
+  <a class="brand" href="/pages/dashboard.html"><span class="brand-mark">و</span><span class="brand-name">WASEL<span>.</span></span></a>
+  <span class="topbar-note" data-user-role>بوابة الإدارة</span>
+  <button class="button button-soft" id="logoutBtn" type="button">تسجيل الخروج</button>
+</header>
+<div class="app-shell"><aside class="sidebar">
+  <div class="sidebar-title">القائمة الرئيسية</div>
+  <a class="side-link" href="/pages/dashboard.html">▦ نظرة عامة</a>
+  <a class="side-link" href="/pages/reports.html">▤ إدارة البلاغات</a>
+  <a class="side-link" href="/pages/inspectors.html">⌖ التفتيش الميداني</a>
+  <a class="side-link" href="/pages/analytics.html">◫ التحليلات والمؤشرات</a>
+  <div class="sidebar-title">الحساب</div>
+  <div class="side-link" style="cursor:default"><span data-user-name>المستخدم</span></div>
+</aside>
+<main class="main-content">
+  <div class="page-heading"><div><span class="eyebrow">إدارة الحالات</span><h1>البلاغات</h1><p class="muted small">عرض البلاغات التي تسمح بها صلاحيات حسابك.</p></div></div>
+  <section class="card content-card">
+    <div class="toolbar">
+      <input id="searchInput" type="search" placeholder="ابحث في البلاغات..." aria-label="بحث">
+      <select id="statusFilter" aria-label="تصفية حسب الحالة">
+        <option value="">كل الحالات</option><option value="submitted">مقدم</option>
+        <option value="under_review">قيد المراجعة</option><option value="inspection_assigned">تم تعيين فحص</option>
+        <option value="in_progress">قيد المعالجة</option><option value="resolved">تم الحل</option>
+        <option value="rejected">مرفوض مع توضيح</option>
+      </select>
+    </div>
+    <p id="reportsMessage" class="muted small" aria-live="polite">جارٍ تجهيز القائمة...</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>رقم البلاغ</th><th>التصنيف</th><th>المحافظة</th><th>الأولوية</th><th>الحالة</th><th>التاريخ</th></tr></thead>
+      <tbody id="reportsBody"></tbody>
+    </table></div>
+  </section>
+  <p class="data-note">لا تعرض هذه النسخة بيانات شخصية للمبلغين. أضف إجراءات التفويض والتدقيق قبل استخدام أي بيانات حقيقية.</p>
+</main></div>
+<script type="module" src="/src/js/reports.js"></script>
+</body></html>
